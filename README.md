@@ -228,10 +228,10 @@ Based on the current state of `router.cc`:
 - [x] `enviarHELLO`, `procesarHELLO`
 - [x] `iniciarLSP`, `enviarMAPPING`, `procesarMAPPING`
 - [x] `clasificaFEC`, `clasificarEtiquetar`, `swap`
-- [ ] `conmutarMedianteEtiqueta` (read label, LFIB index, out-port, service, action, `swap`, `decapsulate`)
-- [ ] Remove the leftover `COMPLETAR` comments (the `COMPLETAR INGENIERÍA TRÁFICO` ones belong to part 3)
-- [ ] Verify the LFIBs of all LSRs (Exercise 1)
-- [ ] Repeat the part 1 tests with MPLS and fill in the tables (Exercise 2)
+- [x] `conmutarMedianteEtiqueta` (read label, LFIB index, out-port, service, action, `swap`, `decapsulate`)
+- [x] Remove the leftover `COMPLETAR` comments (the `COMPLETAR INGENIERÍA TRÁFICO` ones belong to part 3)
+- [x] Verify the LFIBs of all LSRs (Exercise 1)
+- [x] Repeat the part 1 tests with MPLS and fill in the tables (Exercise 2)
 
 > Tick the boxes as you complete each item.
 
