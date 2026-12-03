@@ -233,8 +233,6 @@ Based on the current state of `router.cc`:
 - [x] Verify the LFIBs of all LSRs (Exercise 1)
 - [x] Repeat the part 1 tests with MPLS and fill in the tables (Exercise 2)
 
-> Tick the boxes as you complete each item.
-
 ## ⚠️ Notes
 
 - In this part **all packets have `tipoServicio = 0`**; service differentiation and
