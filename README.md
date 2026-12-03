@@ -7,7 +7,7 @@
 
 # MPLS Label Switching with LDP — OMNeT++ Simulation
 
-**ETSIT · University of Málaga** | **Authors:** _name1_, _name2_
+**ETSIT · University of Málaga** | **Author:** Juan Carlos Mesa Ciruelo
 **Course:** Redes y Servicios de Telecomunicación 3 (B.Sc. in Telematics Engineering) · Academic year 2026-27
 **Lecturer:** María Carmen España Boquera
 **Version:** 1.0 (Practice, part 2)
